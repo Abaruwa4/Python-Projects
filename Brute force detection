@@ -1,0 +1,17 @@
+import string
+import random
+
+password = input ("Enter the password: ")
+
+char = list(string.printable)
+
+# Will print all lower case and upper case characters, including special characters
+
+while True:
+    var = random.choices(char, k=len(password))
+    # a list of characters will be generated randomly with a limit on the number 
+    print(">>>>>>>>", var, "<<<<<<<<")
+    ps = "".join(var)
+    if password == ps:
+        print("Your password is ", ps)
+        break
