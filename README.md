@@ -10,9 +10,9 @@ This repository documents my progression in learning Python, beginning with core
 
 **Technologies Used**
 
-Python 3
-Visual Studio Code
-Git
+Python 3, 
+Visual Studio Code, 
+Git, 
 GitHub
 
 **Projects Included**
@@ -59,8 +59,8 @@ Run a Project
 Navigate to the project directory and run the desired Python file:
 
 python filename.py
-Learning Outcomes
 
+**Learning Outcomes**
 **Through these projects, I have gained experience with:**
 
 Python syntax and programming fundamentals
