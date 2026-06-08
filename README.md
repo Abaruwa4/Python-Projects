@@ -18,33 +18,43 @@ GitHub
 **Projects Included**
 
 **1. Numbers in Python**
+
 Examples demonstrating Python's numeric data types, arithmetic operations, and mathematical calculations.
 
 **2. String Methods**
+
 Examples showcasing common Python string methods and how they can be used to manipulate and format text.
 
 **3. Conditional Statements**
+
 Exercises demonstrating the use of if, elif, and else statements to control program logic and decision-making.
 
 **4. Defining Functions**
+
 Examples showing how to create and use functions, including passing parameters and returning values.
 
 **5. Number Guessing Game**
+
 A command-line game where the user attempts to guess a randomly generated number within a specified range.
 
 **6. Roll the Dice Game**
+
 A simple dice-rolling simulator that uses Python's random module to generate realistic dice outcomes.
 
 **7. Rock, Paper, Scissors Game**
+
 A classic game where the user plays against the computer, which randomly selects its move.
 
 **8. Password Generator**
+
 A password generation tool that creates 10 secure passwords, each containing 20 characters made up of uppercase letters, lowercase letters, numbers, and special symbols.
 
 **9. Password Strength Checker**
+
 A utility that evaluates the strength of a password based on factors such as length, complexity, and character diversity.
 
 **10. Password Brute Force Simulator**
+
 An educational project that demonstrates how password guessing works. The user enters a password, and the program repeatedly generates random character combinations until it successfully matches the password. Once found, the program displays the password and stops execution.
 
 **Getting Started
@@ -61,6 +71,7 @@ Navigate to the project directory and run the desired Python file:
 python filename.py
 
 **Learning Outcomes**
+
 **Through these projects, I have gained experience with:**
 
 Python syntax and programming fundamentals
